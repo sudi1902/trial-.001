@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podcast Park - Austin Virtual World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+    <div id="hud">
+      <div id="hud-title">PODCAST PARK <span class="hud-sub">Austin, TX</span></div>
+      <div id="hud-hint">Use <kbd>WASD</kbd> or <kbd>Arrow Keys</kbd> to move &bull; Walk to a booth and press <kbd>E</kbd> or click it</div>
+    </div>
+  </div>
+
+  <!-- Booth Modal -->
+  <div id="modal-overlay" class="hidden">
+    <div id="modal">
+      <button id="modal-close">&times;</button>
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+      <div id="modal-video"></div>
+      <h3>Featured Products</h3>
+      <div id="modal-products"></div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
