@@ -3,65 +3,509 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Podcast Carousel Creator</title>
+    <title>Wellnest Aesthetics | Luxury Skincare & Wellness</title>
+    <meta name="description" content="Wellnest Aesthetics offers premium skincare treatments, injectables, and wellness services. Discover your most radiant self.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Podcast Carousel Creator</h1>
-            <p class="subtitle">Turn any YouTube podcast into TikTok & Instagram carousel slides</p>
-        </header>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <span class="preloader-text">Wellnest</span>
+        </div>
+    </div>
 
-        <form id="generator-form" class="card">
-            <div class="form-group">
-                <label for="url">YouTube URL</label>
-                <input type="url" id="url" placeholder="https://www.youtube.com/watch?v=..." required>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">Wellnest Aesthetics</a>
+            <div class="nav-links" id="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#contact">Contact</a>
             </div>
+            <a href="#contact" class="nav-cta">Book Now</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
 
-            <div class="form-row">
-                <div class="form-group">
-                    <label for="num-quotes">Number of Slides</label>
-                    <select id="num-quotes">
-                        <option value="3">3</option>
-                        <option value="4">4</option>
-                        <option value="5" selected>5</option>
-                        <option value="6">6</option>
-                        <option value="7">7</option>
-                        <option value="8">8</option>
-                        <option value="9">9</option>
-                    </select>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#testimonials" class="mobile-link">Reviews</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#contact" class="mobile-cta">Book a Consultation</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1920&q=80&auto=format&fit=crop"
+                 alt="Woman with glowing, radiant skin"
+                 class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-label fade-up">Luxury Aesthetics & Wellness</p>
+            <h1 class="hero-title fade-up">Your Skin.<br>Elevated.</h1>
+            <p class="hero-subtitle fade-up">Science-backed treatments designed to reveal your most radiant, natural beauty.</p>
+            <div class="hero-actions fade-up">
+                <a href="#services" class="btn btn-light">Explore Treatments</a>
+                <a href="#contact" class="btn btn-outline-light">Book Now</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <span>Rejuvenate</span>
+            <span class="dot"></span>
+            <span>Restore</span>
+            <span class="dot"></span>
+            <span>Radiate</span>
+            <span class="dot"></span>
+            <span>Refine</span>
+            <span class="dot"></span>
+            <span>Renew</span>
+            <span class="dot"></span>
+            <span>Rejuvenate</span>
+            <span class="dot"></span>
+            <span>Restore</span>
+            <span class="dot"></span>
+            <span>Radiate</span>
+            <span class="dot"></span>
+            <span>Refine</span>
+            <span class="dot"></span>
+            <span>Renew</span>
+            <span class="dot"></span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80&auto=format&fit=crop"
+                         alt="Elegant spa treatment room">
+                    <div class="about-image-accent"></div>
                 </div>
-
-                <div class="form-group">
-                    <label for="format">Format</label>
-                    <div class="toggle-group">
-                        <button type="button" class="toggle active" data-value="tiktok">TikTok (9:16)</button>
-                        <button type="button" class="toggle" data-value="instagram">Instagram (1:1)</button>
+                <div class="about-content reveal-right">
+                    <span class="section-label">Our Philosophy</span>
+                    <h2 class="section-title">Where Science Meets<br>Natural Beauty</h2>
+                    <p class="about-text">
+                        At Wellnest Aesthetics, we believe that true beauty begins with healthy skin.
+                        Our approach combines cutting-edge medical aesthetics with a deep understanding
+                        of your unique skin biology to create personalized treatment plans that deliver
+                        real, lasting results.
+                    </p>
+                    <p class="about-text">
+                        Every treatment is performed by our team of experienced, board-certified
+                        professionals in a serene, luxurious environment designed to make you feel
+                        as beautiful on the outside as you do on the inside.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5K+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Expert Treatments</span>
+                        </div>
                     </div>
                 </div>
             </div>
-
-            <button type="submit" class="btn-primary" id="generate-btn">Generate Carousel</button>
-        </form>
-
-        <div id="loading" class="hidden">
-            <div class="spinner"></div>
-            <p>Extracting transcript & generating slides...</p>
         </div>
+    </section>
 
-        <div id="error" class="hidden card error-card">
-            <p id="error-message"></p>
+    <!-- Full-Width Image Break -->
+    <section class="image-break">
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1920&q=80&auto=format&fit=crop"
+             alt="Serene beauty and wellness"
+             class="parallax-image">
+        <div class="image-break-overlay"></div>
+        <div class="image-break-content">
+            <p class="image-break-quote">"Beauty is not about perfection. It's about celebrating the skin you're in."</p>
         </div>
+    </section>
 
-        <div id="results" class="hidden">
-            <div class="results-header">
-                <h2 id="podcast-title"></h2>
-                <button class="btn-primary" id="download-all">Download All Slides</button>
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">What We Offer</span>
+                <h2 class="section-title">Our Signature<br>Treatments</h2>
+                <p class="section-desc">Curated treatments tailored to your unique skin goals, powered by the latest in aesthetic innovation.</p>
             </div>
-            <div id="slides-grid" class="slides-grid"></div>
+
+            <div class="services-grid">
+                <div class="service-card reveal-up">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=600&q=80&auto=format&fit=crop"
+                             alt="Injectable treatments">
+                        <div class="service-overlay">
+                            <span class="service-cta">Learn More</span>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3>Injectables & Fillers</h3>
+                        <p>Subtle enhancements with Botox, Dysport, and premium dermal fillers for naturally youthful contours.</p>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-up">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80&auto=format&fit=crop"
+                             alt="Advanced facial treatments">
+                        <div class="service-overlay">
+                            <span class="service-cta">Learn More</span>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3>Medical Facials</h3>
+                        <p>Clinical-grade facials combining HydraFacial, chemical peels, and LED therapy for transformative results.</p>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-up">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=600&q=80&auto=format&fit=crop"
+                             alt="Laser skin treatments">
+                        <div class="service-overlay">
+                            <span class="service-cta">Learn More</span>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3>Laser Treatments</h3>
+                        <p>Advanced laser technology for skin resurfacing, pigmentation correction, and lasting hair removal.</p>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-up">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbec6d?w=600&q=80&auto=format&fit=crop"
+                             alt="Body contouring treatments">
+                        <div class="service-overlay">
+                            <span class="service-cta">Learn More</span>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3>Body Sculpting</h3>
+                        <p>Non-invasive body contouring and skin tightening treatments that sculpt and define your natural silhouette.</p>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-up">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80&auto=format&fit=crop"
+                             alt="Microneedling skin treatment">
+                        <div class="service-overlay">
+                            <span class="service-cta">Learn More</span>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3>Microneedling & PRP</h3>
+                        <p>Stimulate collagen production and rejuvenate your complexion with microneedling and platelet-rich plasma.</p>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-up">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600&q=80&auto=format&fit=crop"
+                             alt="IV wellness therapy">
+                        <div class="service-overlay">
+                            <span class="service-cta">Learn More</span>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3>IV Wellness Therapy</h3>
+                        <p>Revitalize from within with customized vitamin infusions designed to boost energy, immunity, and glow.</p>
+                    </div>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Real Results</span>
+                <h2 class="section-title">The Wellnest<br>Transformation</h2>
+                <p class="section-desc">See the difference our personalized approach makes. Real clients, real results.</p>
+            </div>
+        </div>
+        <div class="gallery-scroll">
+            <div class="gallery-track">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80&auto=format&fit=crop"
+                         alt="Client result">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1505944270255-72b8c68c6a70?w=500&q=80&auto=format&fit=crop"
+                         alt="Client result">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&q=80&auto=format&fit=crop"
+                         alt="Client result">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=500&q=80&auto=format&fit=crop"
+                         alt="Client result">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=500&q=80&auto=format&fit=crop"
+                         alt="Client result">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?w=500&q=80&auto=format&fit=crop"
+                         alt="Client result">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section (Full Width Image) -->
+    <section class="experience-section">
+        <div class="experience-grid">
+            <div class="experience-image">
+                <img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=1200&q=80&auto=format&fit=crop"
+                     alt="Luxurious treatment experience">
+            </div>
+            <div class="experience-content">
+                <span class="section-label">The Experience</span>
+                <h2 class="section-title">More Than a Treatment.<br>A Ritual.</h2>
+                <p>From the moment you step through our doors, every detail has been considered. Warm lighting, curated scents, and a team that listens. We don't rush. We don't cut corners. Because your skin deserves intention.</p>
+                <ul class="experience-list">
+                    <li>
+                        <span class="exp-number">01</span>
+                        <div>
+                            <strong>Personalized Consultation</strong>
+                            <p>We analyze your skin, understand your goals, and craft a bespoke plan.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="exp-number">02</span>
+                        <div>
+                            <strong>Expert Treatment</strong>
+                            <p>Your treatment is performed by certified professionals using premium products.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="exp-number">03</span>
+                        <div>
+                            <strong>Ongoing Care</strong>
+                            <p>Follow-up support and skincare guidance to maintain your radiant results.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Client Love</span>
+                <h2 class="section-title">Words From<br>Our Community</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                    </div>
+                    <p class="testimonial-text">"I've never felt more confident in my skin. The team at Wellnest truly listens and the results speak for themselves. My skin has never looked this radiant."</p>
+                    <div class="testimonial-author">
+                        <span class="author-name">Sarah M.</span>
+                        <span class="author-treatment">HydraFacial & Botox</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                    </div>
+                    <p class="testimonial-text">"The atmosphere is so calming and luxurious. Every visit feels like a mini retreat. The laser treatment completely transformed my skin texture."</p>
+                    <div class="testimonial-author">
+                        <span class="author-name">Jennifer L.</span>
+                        <span class="author-treatment">Laser Resurfacing</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                    </div>
+                    <p class="testimonial-text">"Professional, knowledgeable, and genuinely caring. I came for lip filler and left with a whole new skincare routine that's changed my life."</p>
+                    <div class="testimonial-author">
+                        <span class="author-name">Amanda K.</span>
+                        <span class="author-treatment">Dermal Fillers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1920&q=80&auto=format&fit=crop"
+                 alt="Beautiful skin close-up"
+                 class="cta-image">
+            <div class="cta-overlay"></div>
+        </div>
+        <div class="cta-content">
+            <span class="section-label section-label-light">Begin Your Journey</span>
+            <h2 class="cta-title">Ready to Reveal<br>Your Best Skin?</h2>
+            <p class="cta-text">Book your complimentary consultation today and let our experts create a personalized treatment plan just for you.</p>
+            <a href="#contact" class="btn btn-light btn-lg">Schedule Consultation</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <span class="section-label">Get in Touch</span>
+                    <h2 class="section-title">Visit<br>Wellnest</h2>
+                    <p class="contact-intro">We'd love to welcome you. Reach out to schedule your consultation or simply stop by to learn more about our treatments.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-item-label">Address</span>
+                            <p>123 Beauty Boulevard, Suite 200<br>Beverly Hills, CA 90210</p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-item-label">Phone</span>
+                            <p><a href="tel:+13105551234">(310) 555-1234</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-item-label">Email</span>
+                            <p><a href="mailto:hello@wellnestaesthetics.com">hello@wellnestaesthetics.com</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-item-label">Hours</span>
+                            <p>Mon - Fri: 9am - 7pm<br>Sat: 9am - 5pm<br>Sun: Closed</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="TikTok" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper reveal-right">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <select id="service">
+                                <option value="" disabled selected>Select a Service</option>
+                                <option value="injectables">Injectables & Fillers</option>
+                                <option value="facials">Medical Facials</option>
+                                <option value="laser">Laser Treatments</option>
+                                <option value="body">Body Sculpting</option>
+                                <option value="microneedling">Microneedling & PRP</option>
+                                <option value="iv">IV Wellness Therapy</option>
+                                <option value="consultation">General Consultation</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Tell us about your goals..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark btn-full">Request Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">Wellnest Aesthetics</h3>
+                    <p class="footer-tagline">Science-backed beauty. Naturally you.</p>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h4>Treatments</h4>
+                        <a href="#services">Injectables</a>
+                        <a href="#services">Medical Facials</a>
+                        <a href="#services">Laser Treatments</a>
+                        <a href="#services">Body Sculpting</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#about">About Us</a>
+                        <a href="#testimonials">Reviews</a>
+                        <a href="#gallery">Gallery</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Wellnest Aesthetics. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
 
     <script src="/static/app.js"></script>
 </body>
